@@ -1,0 +1,2017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhoraji Nagarpalika | Rajkot District, Gujarat</title>
+  <meta name="description" content="Official website of Dhoraji Nagarpalika, Rajkot District, Gujarat. Access municipal services, notices, tax payment, certificates and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@300;400;500;600;700&family=Tiro+Devanagari+Hindi&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== CSS VARIABLES ===== */
+    :root {
+      --navy: #1a2b4a;
+      --navy-light: #243659;
+      --saffron: #e8701a;
+      --saffron-light: #f5893d;
+      --india-green: #138808;
+      --blue-accent: #1565c0;
+      --blue-light: #1e88e5;
+      --sky: #e8f1fb;
+      --sky-mid: #d0e4f7;
+      --white: #ffffff;
+      --off-white: #f8fafd;
+      --grey-100: #f1f3f6;
+      --grey-200: #e2e8f0;
+      --grey-400: #94a3b8;
+      --grey-600: #475569;
+      --grey-800: #1e293b;
+      --text-primary: #1a2b4a;
+      --text-body: #374151;
+      --text-muted: #6b7280;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.05);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.10), 0 4px 12px rgba(0,0,0,0.06);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --transition: all 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Hind Vadodara', sans-serif;
+      color: var(--text-body);
+      background: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ===== UTILITY ===== */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .section-pad { padding: 72px 0; }
+    .section-pad-sm { padding: 56px 0; }
+    .text-center { text-align: center; }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      background: var(--sky);
+      color: var(--blue-accent);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(24px, 4vw, 34px);
+      color: var(--navy);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+    .section-sub {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+    .section-header { margin-bottom: 44px; }
+    .divider {
+      width: 52px; height: 3px;
+      background: linear-gradient(90deg, var(--saffron), var(--blue-accent));
+      border-radius: 2px;
+      margin: 14px 0 16px;
+    }
+    .divider.center { margin: 14px auto 16px; }
+
+    /* ===== TICKER BAR ===== */
+    .ticker-bar {
+      background: var(--navy);
+      color: var(--white);
+      padding: 8px 0;
+      font-size: 13px;
+      overflow: hidden;
+      position: relative;
+    }
+    .ticker-bar .ticker-label {
+      background: var(--saffron);
+      color: white;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 14px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-right: 16px;
+    }
+    .ticker-wrapper { display: flex; align-items: center; }
+    .ticker-track {
+      display: flex;
+      gap: 48px;
+      animation: ticker 28s linear infinite;
+      white-space: nowrap;
+    }
+    .ticker-track span { color: #c7d8f0; }
+    .ticker-track span::before { content: "📢 "; }
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .ticker-track:hover { animation-play-state: paused; }
+
+    /* ===== HEADER / NAV ===== */
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--grey-200);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      transition: var(--transition);
+    }
+    .site-header.scrolled {
+      box-shadow: 0 2px 16px rgba(26,43,74,0.10);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 24px;
+    }
+    .logo-block {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+    .logo-emblem {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue-accent) 100%);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: white;
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(26,43,74,0.25);
+      position: relative;
+      overflow: hidden;
+    }
+    .logo-emblem::after {
+      content: '';
+      position: absolute;
+      top: -10px; left: -10px;
+      width: 35px; height: 35px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+    }
+    .logo-text { line-height: 1.25; }
+    .logo-text strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .logo-text span {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+    .main-nav ul {
+      display: flex;
+      gap: 2px;
+      align-items: center;
+    }
+    .main-nav a {
+      display: block;
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--grey-600);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      position: relative;
+    }
+    .main-nav a:hover, .main-nav a.active {
+      color: var(--blue-accent);
+      background: var(--sky);
+    }
+    .nav-cta {
+      background: var(--navy) !important;
+      color: white !important;
+      padding: 8px 18px !important;
+      border-radius: var(--radius-sm) !important;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--navy-light) !important; }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+    .hamburger:hover { background: var(--grey-100); }
+    .hamburger span {
+      display: block;
+      width: 22px; height: 2px;
+      background: var(--navy);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ===== MOBILE NAV ===== */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: white;
+      z-index: 999;
+      flex-direction: column;
+      padding: 80px 24px 32px;
+      transform: translateX(100%);
+      transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+    .mobile-nav.open { transform: translateX(0); display: flex; }
+    .mobile-nav a {
+      padding: 16px 0;
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--navy);
+      border-bottom: 1px solid var(--grey-100);
+      display: block;
+      transition: var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--blue-accent); padding-left: 8px; }
+    .mobile-nav-close {
+      position: absolute;
+      top: 20px; right: 20px;
+      font-size: 26px;
+      color: var(--navy);
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(155deg, var(--navy) 0%, #1a3666 55%, #0f2040 100%);
+      min-height: 540px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 40%, rgba(21,101,192,0.25) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 10% 80%, rgba(232,112,26,0.12) 0%, transparent 50%);
+    }
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 640px;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      width: 28px; height: 2px;
+      background: var(--saffron);
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5.5vw, 52px);
+      font-weight: 700;
+      color: white;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .hero h1 .highlight {
+      color: #7ab8f5;
+    }
+    .hero-desc {
+      font-size: 16px;
+      color: rgba(255,255,255,0.72);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 520px;
+    }
+    .hero-gujarati {
+      font-size: 20px;
+      color: rgba(255,255,255,0.5);
+      font-weight: 300;
+      margin-bottom: 32px;
+      letter-spacing: 0.02em;
+    }
+    .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--saffron);
+      color: white;
+      padding: 13px 28px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 14.5px;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(232,112,26,0.40);
+    }
+    .btn-primary:hover { background: var(--saffron-light); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(232,112,26,0.45); }
+    .btn-outline {
+      background: rgba(255,255,255,0.10);
+      color: white;
+      padding: 13px 28px;
+      border-radius: var(--radius-sm);
+      font-weight: 500;
+      font-size: 14.5px;
+      transition: var(--transition);
+      border: 1.5px solid rgba(255,255,255,0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      backdrop-filter: blur(4px);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.45); }
+    .hero-stat-bar {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid rgba(255,255,255,0.10);
+    }
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      padding: 18px 0;
+    }
+    .hero-stat {
+      flex: 1;
+      text-align: center;
+      padding: 0 16px;
+      border-right: 1px solid rgba(255,255,255,0.12);
+    }
+    .hero-stat:last-child { border-right: none; }
+    .hero-stat-num {
+      font-size: 22px;
+      font-weight: 700;
+      color: white;
+      display: block;
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 11px;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-top: 4px;
+      display: block;
+    }
+
+    /* ===== QUICK LINKS ===== */
+    .quick-links-section {
+      background: var(--white);
+      padding: 36px 0;
+      border-bottom: 1px solid var(--grey-200);
+    }
+    .quick-links-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+    .quick-link-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 20px 12px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--grey-200);
+      background: var(--white);
+      transition: var(--transition);
+      cursor: pointer;
+      text-align: center;
+    }
+    .quick-link-card:hover {
+      border-color: var(--blue-accent);
+      background: var(--sky);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .ql-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    .ql-blue { background: #e3f2fd; }
+    .ql-green { background: #e8f5e9; }
+    .ql-orange { background: #fff3e0; }
+    .ql-purple { background: #f3e5f5; }
+    .ql-red { background: #fce4ec; }
+    .ql-teal { background: #e0f2f1; }
+    .quick-link-card span {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    /* ===== NOTICES ===== */
+    .notices-section { background: var(--off-white); }
+    .notices-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .notice-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border: 1px solid var(--grey-200);
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .notice-card:hover {
+      border-color: var(--blue-accent);
+      box-shadow: var(--shadow-md);
+      transform: translateX(4px);
+    }
+    .notice-date-block {
+      text-align: center;
+      background: var(--navy);
+      color: white;
+      border-radius: 8px;
+      padding: 8px 12px;
+      min-width: 54px;
+      flex-shrink: 0;
+    }
+    .notice-date-block .day { font-size: 22px; font-weight: 700; line-height: 1; }
+    .notice-date-block .month { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.8; margin-top: 2px; }
+    .notice-body { flex: 1; }
+    .notice-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--saffron);
+      margin-bottom: 5px;
+    }
+    .notice-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.45;
+      margin-bottom: 8px;
+    }
+    .notice-footer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .notice-dept {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .notice-download {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue-accent);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: auto;
+      padding: 4px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--sky-mid);
+      background: var(--sky);
+      transition: var(--transition);
+    }
+    .notice-download:hover { background: var(--blue-accent); color: white; border-color: var(--blue-accent); }
+    .notices-list { display: flex; flex-direction: column; gap: 12px; }
+
+    /* Notice Sidebar */
+    .notice-sidebar {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--grey-200);
+      overflow: hidden;
+    }
+    .sidebar-head {
+      background: var(--navy);
+      color: white;
+      padding: 16px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sidebar-item {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--grey-100);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .sidebar-item:last-child { border-bottom: none; }
+    .sidebar-item:hover { background: var(--sky); }
+    .sidebar-item-title {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--navy);
+      line-height: 1.4;
+      margin-bottom: 4px;
+    }
+    .sidebar-item-date { font-size: 11.5px; color: var(--text-muted); }
+    .new-badge {
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 1px 6px;
+      background: #ef4444;
+      color: white;
+      border-radius: 3px;
+      text-transform: uppercase;
+      margin-left: 6px;
+      animation: blink 1.5s ease infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.5} }
+    .view-all-btn {
+      display: block;
+      text-align: center;
+      padding: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--blue-accent);
+      background: var(--sky);
+      border-top: 1px solid var(--grey-200);
+      transition: var(--transition);
+    }
+    .view-all-btn:hover { background: var(--blue-accent); color: white; }
+
+    /* ===== ABOUT ===== */
+    .about-section { background: var(--white); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about-visual {
+      position: relative;
+    }
+    .about-img-main {
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, var(--sky) 0%, var(--sky-mid) 100%);
+      height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+      border: 1px solid var(--grey-200);
+      overflow: hidden;
+      position: relative;
+    }
+    .about-img-main::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(26,43,74,0.05) 0%, transparent 60%);
+    }
+    .about-float-card {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: white;
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--grey-200);
+    }
+    .about-float-card .num {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--navy);
+      display: block;
+    }
+    .about-float-card .lbl {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .about-text .section-sub { max-width: 100%; }
+    .about-facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .fact-item {
+      padding: 16px;
+      background: var(--off-white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--grey-200);
+    }
+    .fact-icon { font-size: 22px; margin-bottom: 8px; }
+    .fact-label { font-size: 11.5px; color: var(--text-muted); font-weight: 500; margin-bottom: 3px; }
+    .fact-value { font-size: 15px; font-weight: 700; color: var(--navy); }
+
+    /* ===== DEPARTMENTS ===== */
+    .dept-section { background: var(--off-white); }
+    .dept-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .dept-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 28px 22px;
+      border: 1.5px solid var(--grey-200);
+      transition: var(--transition);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .dept-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--navy), var(--blue-accent));
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+    .dept-card:hover { border-color: var(--blue-accent); box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .dept-card:hover::after { transform: scaleX(1); }
+    .dept-icon-wrap {
+      width: 56px; height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+    .dept-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .dept-desc { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
+    .dept-link {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--blue-accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .dept-link::after { content: '→'; transition: var(--transition); }
+    .dept-card:hover .dept-link::after { transform: translateX(4px); }
+
+    /* ===== SERVICES ===== */
+    .services-section { background: var(--navy); position: relative; overflow: hidden; }
+    .services-section::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.03);
+    }
+    .services-section .section-title { color: white; }
+    .services-section .section-sub { color: rgba(255,255,255,0.60); }
+    .services-section .badge { background: rgba(255,255,255,0.12); color: rgba(255,255,255,0.80); }
+    .services-section .divider { background: linear-gradient(90deg, var(--saffron), rgba(255,255,255,0.3)); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .service-card {
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.10);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: var(--transition);
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+    }
+    .service-card:hover {
+      background: rgba(255,255,255,0.11);
+      border-color: rgba(255,255,255,0.25);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+    }
+    .service-icon {
+      font-size: 32px;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .service-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 8px;
+    }
+    .service-desc { font-size: 13px; color: rgba(255,255,255,0.60); line-height: 1.6; margin-bottom: 18px; }
+    .service-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #7ab8f5;
+      transition: var(--transition);
+    }
+    .service-btn::after { content: '→'; transition: transform 0.2s; }
+    .service-card:hover .service-btn::after { transform: translateX(4px); }
+
+    /* ===== DOWNLOADS ===== */
+    .downloads-section { background: var(--white); }
+    .downloads-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .download-card {
+      background: var(--off-white);
+      border: 1px solid var(--grey-200);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: var(--transition);
+    }
+    .download-card:hover { border-color: var(--blue-accent); background: var(--sky); box-shadow: var(--shadow-sm); }
+    .dl-icon {
+      width: 44px; height: 44px;
+      background: #ffebee;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .dl-info { flex: 1; }
+    .dl-name { font-size: 14px; font-weight: 600; color: var(--navy); margin-bottom: 2px; }
+    .dl-meta { font-size: 11.5px; color: var(--text-muted); }
+    .dl-btn {
+      background: var(--blue-accent);
+      color: white;
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: var(--transition);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .dl-btn:hover { background: var(--navy); }
+
+    /* ===== OFFICIALS ===== */
+    .officials-section { background: var(--off-white); }
+    .officials-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .official-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--grey-200);
+      overflow: hidden;
+      transition: var(--transition);
+      text-align: center;
+    }
+    .official-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .official-img {
+      width: 100%;
+      aspect-ratio: 1/1;
+      background: linear-gradient(135deg, var(--sky) 0%, var(--sky-mid) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 60px;
+      position: relative;
+    }
+    .official-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 50%, rgba(26,43,74,0.08));
+    }
+    .official-info { padding: 18px; }
+    .official-name { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .official-desig {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .official-contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--blue-accent);
+      font-weight: 500;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-section { background: var(--white); }
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .contact-info-block { display: flex; flex-direction: column; gap: 20px; }
+    .contact-info-card {
+      display: flex;
+      gap: 16px;
+      padding: 20px;
+      background: var(--off-white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--grey-200);
+      align-items: flex-start;
+    }
+    .ci-icon {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .ci-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 5px; }
+    .ci-val { font-size: 14.5px; color: var(--navy); font-weight: 500; line-height: 1.6; }
+    /* Map placeholder */
+    .map-placeholder {
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #e8f1fb 0%, #d0e4f7 100%);
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      border: 1px solid var(--grey-200);
+      margin-top: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Contact Form */
+    .contact-form-wrap {
+      background: var(--off-white);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      border: 1px solid var(--grey-200);
+    }
+    .form-title { font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .form-sub { font-size: 13.5px; color: var(--text-muted); margin-bottom: 24px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-label { font-size: 12.5px; font-weight: 600; color: var(--grey-600); }
+    .form-input, .form-select, .form-textarea {
+      padding: 10px 14px;
+      border: 1.5px solid var(--grey-200);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--text-body);
+      background: white;
+      transition: var(--transition);
+      outline: none;
+    }
+    .form-textarea { resize: vertical; min-height: 110px; }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--blue-accent);
+      box-shadow: 0 0 0 3px rgba(21,101,192,0.10);
+    }
+    .form-submit {
+      width: 100%;
+      background: var(--navy);
+      color: white;
+      padding: 13px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+    }
+    .form-submit:hover { background: var(--blue-accent); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(21,101,192,0.25); }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--grey-800);
+      color: rgba(255,255,255,0.75);
+    }
+    .footer-main { padding: 56px 0 36px; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+    }
+    .footer-brand .logo-emblem { background: rgba(255,255,255,0.10); }
+    .footer-brand .logo-text strong { color: white; }
+    .footer-brand .logo-text span { color: rgba(255,255,255,0.45); }
+    .footer-brand .logo-block { margin-bottom: 20px; }
+    .footer-desc {
+      font-size: 13.5px;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+    .footer-social { display: flex; gap: 10px; }
+    .social-btn {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .social-btn:hover { background: rgba(255,255,255,0.18); }
+    .footer-col-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 20px;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a {
+      font-size: 13.5px;
+      color: rgba(255,255,255,0.55);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .footer-links a::before { content: '›'; color: var(--saffron); font-size: 16px; }
+    .footer-links a:hover { color: white; padding-left: 4px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 20px 0;
+    }
+    .footer-bottom-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-bottom-inner p { font-size: 12.5px; color: rgba(255,255,255,0.40); }
+    .footer-bottom-links { display: flex; gap: 20px; }
+    .footer-bottom-links a { font-size: 12px; color: rgba(255,255,255,0.40); transition: var(--transition); }
+    .footer-bottom-links a:hover { color: rgba(255,255,255,0.75); }
+
+    /* India Flag Strip */
+    .india-strip { height: 5px; background: linear-gradient(90deg, #FF9933 33.33%, white 33.33%, white 66.66%, #138808 66.66%); }
+
+    /* ===== SCROLL REVEAL ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s cubic-bezier(0.4,0,0.2,1), transform 0.6s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ===== BACK TO TOP ===== */
+    .back-to-top {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      width: 44px; height: 44px;
+      background: var(--navy);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      cursor: pointer;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: var(--transition);
+      z-index: 999;
+    }
+    .back-to-top.visible { opacity: 1; transform: translateY(0); }
+    .back-to-top:hover { background: var(--blue-accent); transform: translateY(-2px); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .dept-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .officials-grid { grid-template-columns: repeat(2, 1fr); }
+      .quick-links-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .main-nav { display: none; }
+      .hamburger { display: flex; }
+      .hero { min-height: 480px; }
+      .hero-stat-bar { position: relative; }
+      .hero-stats { overflow-x: auto; gap: 0; }
+      .hero-stat { min-width: 100px; }
+      .notices-layout { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; gap: 36px; }
+      .about-float-card { right: 0; bottom: -10px; }
+      .contact-layout { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .downloads-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      .footer-bottom-inner { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      .quick-links-grid { grid-template-columns: repeat(3, 1fr); }
+      .services-grid { grid-template-columns: 1fr; }
+      .dept-grid { grid-template-columns: 1fr; }
+      .officials-grid { grid-template-columns: 1fr; }
+      .section-pad { padding: 52px 0; }
+      .hero h1 { font-size: 28px; }
+      .hero-buttons { flex-direction: column; }
+      .btn-primary, .btn-outline { width: 100%; justify-content: center; }
+    }
+
+    /* ===== TOAST NOTIFICATION ===== */
+    .toast {
+      position: fixed;
+      bottom: 80px;
+      right: 28px;
+      background: var(--navy);
+      color: white;
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(10px);
+      opacity: 0;
+      transition: var(--transition);
+      z-index: 9999;
+      max-width: 280px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- India Tricolor Strip -->
+<div class="india-strip"></div>
+
+<!-- ============================
+     TICKER BAR
+============================= -->
+<div class="ticker-bar">
+  <div class="container">
+    <div class="ticker-wrapper">
+      <span class="ticker-label">🔔 Notice</span>
+      <div class="ticker-track" aria-label="Notice ticker">
+        <span>Property Tax payment deadline extended to 31st March 2025</span>
+        <span>New water connection applications accepted online – Apply now</span>
+        <span>Road repair work in Ward 7 from 10 Apr to 20 Apr – Traffic diversion in effect</span>
+        <span>Health camp on 18 April 2025 at Municipal Hall – Free checkup available</span>
+        <span>Birth & Death certificate now available online – Download instantly</span>
+        <span>Property Tax payment deadline extended to 31st March 2025</span>
+        <span>New water connection applications accepted online – Apply now</span>
+        <span>Road repair work in Ward 7 from 10 Apr to 20 Apr – Traffic diversion in effect</span>
+        <span>Health camp on 18 April 2025 at Municipal Hall – Free checkup available</span>
+        <span>Birth & Death certificate now available online – Download instantly</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================
+     HEADER / NAV
+============================= -->
+<header class="site-header" id="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <a href="#home" class="logo-block" aria-label="Dhoraji Nagarpalika Home">
+        <div class="logo-emblem" aria-hidden="true">🏛</div>
+        <div class="logo-text">
+          <strong>Dhoraji Nagarpalika</strong>
+          <span>Rajkot District · Gujarat Government</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
+  <a href="#home" onclick="closeMobileNav()">🏠 Home</a>
+  <a href="#about" onclick="closeMobileNav()">ℹ️ About</a>
+  <a href="#departments" onclick="closeMobileNav()">🏢 Departments</a>
+  <a href="#services" onclick="closeMobileNav()">⚙️ Services</a>
+  <a href="#notices" onclick="closeMobileNav()">📢 Notices</a>
+  <a href="#downloads" onclick="closeMobileNav()">📥 Downloads</a>
+  <a href="#officials" onclick="closeMobileNav()">👤 Officials</a>
+  <a href="#contact" onclick="closeMobileNav()">📞 Contact</a>
+</nav>
+
+<!-- ============================
+     HERO
+============================= -->
+<section class="hero" id="home" aria-labelledby="hero-heading">
+  <div class="hero-bg-pattern" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Government of Gujarat · Rajkot District</div>
+      <h1 id="hero-heading">
+        Welcome to<br>
+        <span class="highlight">Dhoraji</span> Nagarpalika
+      </h1>
+      <p class="hero-gujarati">ધોરાજી નગરપાલિકામાં આપનું સ્વાગત છે</p>
+      <p class="hero-desc">
+        Serving the citizens of Dhoraji with transparency, accountability, and modern digital services. Your city. Your voice. Our commitment.
+      </p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn-primary">⚙️ Citizen Services</a>
+        <a href="#notices" class="btn-outline">📢 Latest Notices</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stat-bar">
+    <div class="container">
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">72,000+</span>
+          <span class="hero-stat-label">Population Served</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">36</span>
+          <span class="hero-stat-label">Wards</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">12+</span>
+          <span class="hero-stat-label">Departments</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">24/7</span>
+          <span class="hero-stat-label">Online Services</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">1940</span>
+          <span class="hero-stat-label">Established</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     QUICK LINKS
+============================= -->
+<section class="quick-links-section" aria-label="Quick access links">
+  <div class="container">
+    <div class="quick-links-grid">
+      <a href="#" class="quick-link-card reveal" onclick="showToast('🧾 Tax portal opening...')">
+        <div class="ql-icon ql-blue">🧾</div>
+        <span>Pay Property Tax</span>
+      </a>
+      <a href="#" class="quick-link-card reveal reveal-delay-1" onclick="showToast('💧 Water services portal opening...')">
+        <div class="ql-icon ql-teal">💧</div>
+        <span>Water Connection</span>
+      </a>
+      <a href="#" class="quick-link-card reveal reveal-delay-2" onclick="showToast('📄 Certificate portal opening...')">
+        <div class="ql-icon ql-green">📄</div>
+        <span>Birth Certificate</span>
+      </a>
+      <a href="#" class="quick-link-card reveal reveal-delay-3" onclick="showToast('🗺️ Trade license portal opening...')">
+        <div class="ql-icon ql-orange">🗺️</div>
+        <span>Trade License</span>
+      </a>
+      <a href="#" class="quick-link-card reveal reveal-delay-4" onclick="showToast('📥 Downloads section opening...')">
+        <div class="ql-icon ql-purple">📥</div>
+        <span>Download Forms</span>
+      </a>
+      <a href="#contact" class="quick-link-card reveal reveal-delay-4">
+        <div class="ql-icon ql-red">📞</div>
+        <span>Contact Us</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     NOTICES
+============================= -->
+<section class="notices-section section-pad" id="notices" aria-labelledby="notices-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="badge">📢 Announcements</span>
+      <h2 class="section-title" id="notices-heading">Latest Notices & Circulars</h2>
+      <div class="divider"></div>
+      <p class="section-sub">Stay informed about municipal notifications, tenders, public hearings, and official circulars.</p>
+    </div>
+    <div class="notices-layout">
+      <!-- Notices List -->
+      <div class="notices-list">
+        <article class="notice-card reveal" role="article">
+          <div class="notice-date-block">
+            <span class="day">14</span>
+            <span class="month">Apr 2025</span>
+          </div>
+          <div class="notice-body">
+            <div class="notice-tag">Property Tax</div>
+            <h3 class="notice-title">Notice for Property Tax Payment – Last Date Extension to 31 May 2025</h3>
+            <div class="notice-footer">
+              <span class="notice-dept">🏢 Revenue Dept.</span>
+              <a href="#" class="notice-download" onclick="showToast('📄 Downloading PDF...'); return false;">⬇ PDF</a>
+            </div>
+          </div>
+        </article>
+        <article class="notice-card reveal reveal-delay-1" role="article">
+          <div class="notice-date-block">
+            <span class="day">10</span>
+            <span class="month">Apr 2025</span>
+          </div>
+          <div class="notice-body">
+            <div class="notice-tag">Tender</div>
+            <h3 class="notice-title">Tender Notice for Road Repair & Maintenance Works – Ward 3, 7, 12</h3>
+            <div class="notice-footer">
+              <span class="notice-dept">🏗️ Road Dept.</span>
+              <a href="#" class="notice-download" onclick="showToast('📄 Downloading PDF...'); return false;">⬇ PDF</a>
+            </div>
+          </div>
+        </article>
+        <article class="notice-card reveal reveal-delay-2" role="article">
+          <div class="notice-date-block">
+            <span class="day">05</span>
+            <span class="month">Apr 2025</span>
+          </div>
+          <div class="notice-body">
+            <div class="notice-tag">Public Health</div>
+            <h3 class="notice-title">Free Health Checkup & Vaccination Drive – 18 April 2025, Municipal Hall</h3>
+            <div class="notice-footer">
+              <span class="notice-dept">🏥 Health Dept.</span>
+              <a href="#" class="notice-download" onclick="showToast('📄 Downloading PDF...'); return false;">⬇ PDF</a>
+            </div>
+          </div>
+        </article>
+        <article class="notice-card reveal reveal-delay-3" role="article">
+          <div class="notice-date-block">
+            <span class="day">01</span>
+            <span class="month">Apr 2025</span>
+          </div>
+          <div class="notice-body">
+            <div class="notice-tag">Water Supply</div>
+            <h3 class="notice-title">Water Supply Disruption – Ward 9 & 11 on 20 April 2025 (8 AM – 4 PM)</h3>
+            <div class="notice-footer">
+              <span class="notice-dept">💧 Water Dept.</span>
+              <a href="#" class="notice-download" onclick="showToast('📄 Downloading PDF...'); return false;">⬇ PDF</a>
+            </div>
+          </div>
+        </article>
+        <a href="#" class="view-all-btn" onclick="showToast('📋 Loading all notices...'); return false;">View All Notices →</a>
+      </div>
+
+      <!-- Sidebar -->
+      <div>
+        <div class="notice-sidebar reveal reveal-delay-2">
+          <div class="sidebar-head">📌 Important Circulars</div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">New Building Permission Online Portal Launched <span class="new-badge">New</span></div>
+            <div class="sidebar-item-date">📅 12 Apr 2025</div>
+          </div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">RTI Application Process – Updated Guidelines</div>
+            <div class="sidebar-item-date">📅 08 Apr 2025</div>
+          </div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">Electoral Ward Boundary Revision – Public Objections</div>
+            <div class="sidebar-item-date">📅 02 Apr 2025</div>
+          </div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">Garbage Collection Timings – Updated Schedule</div>
+            <div class="sidebar-item-date">📅 28 Mar 2025</div>
+          </div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">Annual Budget Report 2024–25 Published</div>
+            <div class="sidebar-item-date">📅 20 Mar 2025</div>
+          </div>
+          <a href="#" class="view-all-btn" onclick="showToast('📋 Loading circulars...'); return false;">View All Circulars →</a>
+        </div>
+
+        <!-- Emergency Contact -->
+        <div class="notice-sidebar reveal reveal-delay-3" style="margin-top: 16px; border-color: #fee2e2;">
+          <div class="sidebar-head" style="background: #dc2626;">🚨 Emergency Contacts</div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">Control Room (24×7)</div>
+            <div class="sidebar-item-date" style="font-weight: 700; color: #dc2626; font-size: 15px;">📞 02824-220100</div>
+          </div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">Water Emergency</div>
+            <div class="sidebar-item-date" style="font-weight: 700; color: #1565c0;">📞 02824-220200</div>
+          </div>
+          <div class="sidebar-item">
+            <div class="sidebar-item-title">Sanitation Complaint</div>
+            <div class="sidebar-item-date" style="font-weight: 700; color: #138808;">📞 1800-123-4567</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     ABOUT
+============================= -->
+<section class="about-section section-pad" id="about" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-main">
+          🏙️
+          <div style="position:absolute;bottom:0;left:0;right:0;height:60px;background:linear-gradient(to top,rgba(232,241,251,0.9),transparent);"></div>
+        </div>
+        <div class="about-float-card">
+          <span class="num">85+</span>
+          <span class="lbl">Years of Service</span>
+        </div>
+      </div>
+
+      <div class="about-text reveal reveal-delay-2">
+        <span class="badge">About Us</span>
+        <h2 class="section-title" id="about-heading">About Dhoraji &amp; Nagarpalika</h2>
+        <div class="divider"></div>
+        <p class="section-sub" style="margin-bottom:16px;">
+          Dhoraji is a town in Rajkot district, Gujarat, known for its heritage, commerce, and vibrant community. Located approximately 55 km from Rajkot, it is an important hub for the Saurashtra region.
+        </p>
+        <p class="section-sub">
+          Dhoraji Nagarpalika was established to provide civic amenities and local governance to the residents. The municipality manages infrastructure, public health, sanitation, water supply, and urban development under the guidance of elected representatives and a professional administrative team.
+        </p>
+
+        <div class="about-facts">
+          <div class="fact-item">
+            <div class="fact-icon">📍</div>
+            <div class="fact-label">Location</div>
+            <div class="fact-value">Rajkot District, Gujarat</div>
+          </div>
+          <div class="fact-item">
+            <div class="fact-icon">🏘️</div>
+            <div class="fact-label">Municipal Area</div>
+            <div class="fact-value">~22 sq. km</div>
+          </div>
+          <div class="fact-item">
+            <div class="fact-icon">🗳️</div>
+            <div class="fact-label">Council Wards</div>
+            <div class="fact-value">36 Wards</div>
+          </div>
+          <div class="fact-item">
+            <div class="fact-icon">🏛️</div>
+            <div class="fact-label">Established</div>
+            <div class="fact-value">Year 1940</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     DEPARTMENTS
+============================= -->
+<section class="dept-section section-pad" id="departments" aria-labelledby="dept-heading">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="badge">Our Departments</span>
+      <h2 class="section-title" id="dept-heading">Municipal Departments</h2>
+      <div class="divider center"></div>
+      <p class="section-sub" style="margin: 0 auto;">Each department is dedicated to maintaining essential civic services for the citizens of Dhoraji.</p>
+    </div>
+    <div class="dept-grid">
+      <div class="dept-card reveal">
+        <div class="dept-icon-wrap ql-blue">💧</div>
+        <div class="dept-name">Water Supply</div>
+        <p class="dept-desc">Management of drinking water distribution, pipeline maintenance, and new connection applications.</p>
+        <a href="#" class="dept-link" onclick="showToast('💧 Water dept. info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal reveal-delay-1">
+        <div class="dept-icon-wrap ql-orange">🧾</div>
+        <div class="dept-name">Property Tax</div>
+        <p class="dept-desc">Assessment and collection of property tax, tax certificates, and demand notices for all properties.</p>
+        <a href="#" class="dept-link" onclick="showToast('🧾 Tax dept. info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal reveal-delay-2">
+        <div class="dept-icon-wrap ql-green">🚛</div>
+        <div class="dept-name">Sanitation</div>
+        <p class="dept-desc">Garbage collection, waste disposal, street cleaning, and maintaining public sanitation across all wards.</p>
+        <a href="#" class="dept-link" onclick="showToast('🚛 Sanitation dept. info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal reveal-delay-3">
+        <div class="dept-icon-wrap ql-red">🏥</div>
+        <div class="dept-name">Public Health</div>
+        <p class="dept-desc">Health clinics, vaccination drives, birth/death registration, and epidemic prevention measures.</p>
+        <a href="#" class="dept-link" onclick="showToast('🏥 Health dept. info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal">
+        <div class="dept-icon-wrap ql-teal">🏗️</div>
+        <div class="dept-name">Town Planning</div>
+        <p class="dept-desc">Building permissions, construction regulation, and development plan enforcement within municipal limits.</p>
+        <a href="#" class="dept-link" onclick="showToast('🏗️ Town planning info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal reveal-delay-1">
+        <div class="dept-icon-wrap ql-purple">💡</div>
+        <div class="dept-name">Street Lighting</div>
+        <p class="dept-desc">Installation, maintenance, and energy management of street lighting infrastructure across Dhoraji.</p>
+        <a href="#" class="dept-link" onclick="showToast('💡 Street lighting info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal reveal-delay-2">
+        <div class="dept-icon-wrap" style="background:#fff8e1;">🛣️</div>
+        <div class="dept-name">Roads & Drainage</div>
+        <p class="dept-desc">Road construction, pothole repair, stormwater drain upkeep, and traffic management coordination.</p>
+        <a href="#" class="dept-link" onclick="showToast('🛣️ Roads dept. info loading...'); return false;">Learn more</a>
+      </div>
+      <div class="dept-card reveal reveal-delay-3">
+        <div class="dept-icon-wrap" style="background:#e8f5e9;">🌳</div>
+        <div class="dept-name">Parks & Gardens</div>
+        <p class="dept-desc">Maintenance of public parks, tree plantations, green belts, and recreational spaces for citizens.</p>
+        <a href="#" class="dept-link" onclick="showToast('🌳 Parks dept. info loading...'); return false;">Learn more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     SERVICES
+============================= -->
+<section class="services-section section-pad" id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="badge">Citizen Portal</span>
+      <h2 class="section-title" id="services-heading">Online Citizen Services</h2>
+      <div class="divider center"></div>
+      <p class="section-sub" style="margin: 0 auto;">Access government services digitally — anytime, anywhere. No queues, no delays.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <span class="service-icon">📄</span>
+        <div class="service-name">Birth Certificate</div>
+        <p class="service-desc">Apply for birth certificate online. Get verified certificates within 3–5 working days with e-delivery.</p>
+        <a href="#" class="service-btn" onclick="showToast('📄 Birth certificate portal loading...'); return false;">Apply Now</a>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <span class="service-icon">☠️</span>
+        <div class="service-name">Death Certificate</div>
+        <p class="service-desc">Register death events and obtain official death certificates from the Health Department easily.</p>
+        <a href="#" class="service-btn" onclick="showToast('📄 Death certificate portal loading...'); return false;">Apply Now</a>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <span class="service-icon">🧾</span>
+        <div class="service-name">Property Tax Payment</div>
+        <p class="service-desc">Pay your property tax online via UPI, Net Banking, or card. Get instant payment receipt.</p>
+        <a href="#" class="service-btn" onclick="showToast('🧾 Tax payment portal loading...'); return false;">Pay Now</a>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <span class="service-icon">💧</span>
+        <div class="service-name">Water Connection</div>
+        <p class="service-desc">Apply for new water connection, request meter change, or report pipeline issues online.</p>
+        <a href="#" class="service-btn" onclick="showToast('💧 Water portal loading...'); return false;">Apply Now</a>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <span class="service-icon">🏗️</span>
+        <div class="service-name">Building Permission</div>
+        <p class="service-desc">Submit building plans digitally. Track approval status and receive NOC through the portal.</p>
+        <a href="#" class="service-btn" onclick="showToast('🏗️ Building portal loading...'); return false;">Apply Now</a>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <span class="service-icon">🗺️</span>
+        <div class="service-name">Trade License</div>
+        <p class="service-desc">New or renewal of trade license for shops, businesses, and commercial establishments in Dhoraji.</p>
+        <a href="#" class="service-btn" onclick="showToast('🗺️ Trade license portal loading...'); return false;">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     DOWNLOADS
+============================= -->
+<section class="downloads-section section-pad" id="downloads" aria-labelledby="downloads-heading">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="badge">Forms & Documents</span>
+      <h2 class="section-title" id="downloads-heading">Download Centre</h2>
+      <div class="divider center"></div>
+      <p class="section-sub" style="margin: 0 auto;">Download official forms, reports, and documents. All files are in PDF format.</p>
+    </div>
+    <div class="downloads-grid">
+      <div class="download-card reveal">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Birth Certificate Application</div>
+          <div class="dl-meta">PDF · Health Department</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal reveal-delay-1">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Property Tax Self-Assessment Form</div>
+          <div class="dl-meta">PDF · Revenue Department</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal reveal-delay-2">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Water Connection Application</div>
+          <div class="dl-meta">PDF · Water Department</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Trade License New Application</div>
+          <div class="dl-meta">PDF · License Department</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal reveal-delay-1">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Building Permission Application</div>
+          <div class="dl-meta">PDF · Town Planning</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal reveal-delay-2">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">RTI Application Form</div>
+          <div class="dl-meta">PDF · Administration</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Annual Budget Report 2024-25</div>
+          <div class="dl-meta">PDF · Finance Department</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading report...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal reveal-delay-1">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Death Certificate Application</div>
+          <div class="dl-meta">PDF · Health Department</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+      <div class="download-card reveal reveal-delay-2">
+        <div class="dl-icon">📄</div>
+        <div class="dl-info">
+          <div class="dl-name">Grievance / Complaint Form</div>
+          <div class="dl-meta">PDF · Administration</div>
+        </div>
+        <a href="#" class="dl-btn" onclick="showToast('📥 Downloading form...'); return false;">⬇ Download</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     OFFICIALS
+============================= -->
+<section class="officials-section section-pad" id="officials" aria-labelledby="officials-heading">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="badge">Leadership</span>
+      <h2 class="section-title" id="officials-heading">Municipal Officials</h2>
+      <div class="divider center"></div>
+      <p class="section-sub" style="margin: 0 auto;">Meet the elected representatives and administrative officers serving Dhoraji citizens.</p>
+    </div>
+    <div class="officials-grid">
+      <div class="official-card reveal">
+        <div class="official-img">👨‍💼</div>
+        <div class="official-info">
+          <div class="official-name">Shri Rajesh Patel</div>
+          <div class="official-desig">President / Adhyaksha</div>
+          <a href="tel:02824220100" class="official-contact">📞 02824-220100</a>
+        </div>
+      </div>
+      <div class="official-card reveal reveal-delay-1">
+        <div class="official-img">👨‍⚖️</div>
+        <div class="official-info">
+          <div class="official-name">Shri Kamlesh Mer</div>
+          <div class="official-desig">Chief Officer (Mukhya Adhikari)</div>
+          <a href="tel:02824220101" class="official-contact">📞 02824-220101</a>
+        </div>
+      </div>
+      <div class="official-card reveal reveal-delay-2">
+        <div class="official-img">👩‍💼</div>
+        <div class="official-info">
+          <div class="official-name">Smt. Priya Solanki</div>
+          <div class="official-desig">Deputy Chief Officer</div>
+          <a href="tel:02824220102" class="official-contact">📞 02824-220102</a>
+        </div>
+      </div>
+      <div class="official-card reveal reveal-delay-3">
+        <div class="official-img">👨‍🔬</div>
+        <div class="official-info">
+          <div class="official-name">Shri Mahesh Bhatt</div>
+          <div class="official-desig">City Engineer (Nagar Abhiyanta)</div>
+          <a href="tel:02824220103" class="official-contact">📞 02824-220103</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     CONTACT
+============================= -->
+<section class="contact-section section-pad" id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="badge">Get In Touch</span>
+      <h2 class="section-title" id="contact-heading">Contact Dhoraji Nagarpalika</h2>
+      <div class="divider center"></div>
+      <p class="section-sub" style="margin: 0 auto;">Have a query, complaint, or suggestion? Reach us through any of the channels below.</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info-block">
+        <div class="contact-info-card reveal">
+          <div class="ci-icon">📍</div>
+          <div>
+            <div class="ci-title">Office Address</div>
+            <div class="ci-val">Dhoraji Nagarpalika, Municipal Building,<br>Station Road, Dhoraji – 360410,<br>Rajkot District, Gujarat</div>
+          </div>
+        </div>
+        <div class="contact-info-card reveal reveal-delay-1">
+          <div class="ci-icon">📞</div>
+          <div>
+            <div class="ci-title">Phone Numbers</div>
+            <div class="ci-val">Main Office: 02824-220100<br>Fax: 02824-220199<br>Toll-Free: 1800-123-4567</div>
+          </div>
+        </div>
+        <div class="contact-info-card reveal reveal-delay-2">
+          <div class="ci-icon">✉️</div>
+          <div>
+            <div class="ci-title">Email Address</div>
+            <div class="ci-val">info@dhorajinagarpalika.gov.in<br>ceo@dhorajinagarpalika.gov.in</div>
+          </div>
+        </div>
+        <div class="contact-info-card reveal reveal-delay-3">
+          <div class="ci-icon">🕐</div>
+          <div>
+            <div class="ci-title">Office Hours</div>
+            <div class="ci-val">Monday – Friday: 10:30 AM – 6:00 PM<br>Saturday: 10:30 AM – 1:30 PM<br>Sunday & Holidays: Closed</div>
+          </div>
+        </div>
+        <div class="map-placeholder reveal">🗺️</div>
+      </div>
+
+      <div class="contact-form-wrap reveal reveal-delay-2">
+        <div class="form-title">Send Us a Message</div>
+        <p class="form-sub">We respond to all queries within 2 working days.</p>
+        <form id="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="fname">Full Name *</label>
+              <input class="form-input" type="text" id="fname" name="fname" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Mobile Number *</label>
+              <input class="form-input" type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required />
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="email">Email Address</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="dept">Department</label>
+              <select class="form-select" id="dept" name="dept">
+                <option value="">-- Select Department --</option>
+                <option>Water Supply</option>
+                <option>Property Tax</option>
+                <option>Sanitation</option>
+                <option>Public Health</option>
+                <option>Town Planning</option>
+                <option>Roads & Drainage</option>
+                <option>General Administration</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="subject">Subject *</label>
+              <input class="form-input" type="text" id="subject" name="subject" placeholder="Brief subject of your query" required />
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="message">Message *</label>
+              <textarea class="form-textarea" id="message" name="message" placeholder="Describe your query or complaint in detail..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">📨 Submit Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     FOOTER
+============================= -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-block">
+            <div class="logo-emblem">🏛</div>
+            <div class="logo-text">
+              <strong>Dhoraji Nagarpalika</strong>
+              <span>Rajkot District · Gujarat</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Committed to delivering transparent, efficient, and citizen-centric municipal governance to the people of Dhoraji. Building a better tomorrow, together.
+          </p>
+          <div class="footer-social" aria-label="Social media links">
+            <div class="social-btn" title="Facebook" role="button" tabindex="0">📘</div>
+            <div class="social-btn" title="Twitter/X" role="button" tabindex="0">🐦</div>
+            <div class="social-btn" title="YouTube" role="button" tabindex="0">▶️</div>
+            <div class="social-btn" title="WhatsApp" role="button" tabindex="0">💬</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About Nagarpalika</a>
+            <a href="#departments">Departments</a>
+            <a href="#services">Citizen Services</a>
+            <a href="#notices">Notices & Tenders</a>
+            <a href="#downloads">Download Forms</a>
+            <a href="#officials">Officials</a>
+            <a href="#contact">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Services</div>
+          <div class="footer-links">
+            <a href="#">Pay Property Tax</a>
+            <a href="#">Birth Certificate</a>
+            <a href="#">Death Certificate</a>
+            <a href="#">Water Connection</a>
+            <a href="#">Building Permission</a>
+            <a href="#">Trade License</a>
+            <a href="#">RTI Application</a>
+            <a href="#">Grievance Portal</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Useful Links</div>
+          <div class="footer-links">
+            <a href="#">Gujarat Government</a>
+            <a href="#">Rajkot District</a>
+            <a href="#">Gujarat Urban Dev.</a>
+            <a href="#">Digital India Portal</a>
+            <a href="#">MyGov Gujarat</a>
+            <a href="#">e-Nagarpalika</a>
+            <a href="#">National Portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <p>© 2025 Dhoraji Nagarpalika · Rajkot District, Gujarat. All rights reserved.</p>
+        <p>Last Updated: April 2025 &nbsp;|&nbsp; Designed for citizens of Dhoraji</p>
+        <div class="footer-bottom-links">
+          <a href="#">Disclaimer</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Sitemap</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============================
+     JAVASCRIPT
+============================= -->
+<script>
+  // ---- Sticky Header ----
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  }, { passive: true });
+
+  // ---- Hamburger Menu ----
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobile-nav');
+  const mobileClose = document.getElementById('mobile-nav-close');
+
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open', isOpen);
+    mobileNav.style.display = 'flex';
+    hamburger.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  mobileClose.addEventListener('click', closeMobileNav);
+
+  function closeMobileNav() {
+    hamburger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  // ---- Active Nav Link ----
+  const sections = document.querySelectorAll('section[id], .hero[id]');
+  const navLinks = document.querySelectorAll('.main-nav a');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+
+  sections.forEach(s => observer.observe(s));
+
+  // ---- Scroll Reveal ----
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // ---- Back to Top ----
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', () => {
+    backToTop.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  // ---- Toast Notification ----
+  let toastTimer;
+  function showToast(msg) {
+    const toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 3000);
+  }
+
+  // ---- Form Submit ----
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '⏳ Sending...';
+    btn.style.opacity = '0.7';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = '✅ Message Sent!';
+      btn.style.background = 'var(--india-green)';
+      showToast('✅ Your message has been submitted successfully!');
+      setTimeout(() => {
+        e.target.reset();
+        btn.textContent = '📨 Submit Message';
+        btn.style.opacity = '1';
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3000);
+    }, 1800);
+  }
+
+  // ---- Animate hero stats ----
+  function animateCounter(el, target, duration = 1400) {
+    let start = 0;
+    const isFloat = String(target).includes('.');
+    const step = (timestamp) => {
+      if (!start) start = timestamp;
+      const progress = Math.min((timestamp - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const val = Math.floor(eased * target);
+      el.textContent = val.toLocaleString('en-IN') + (el.dataset.suffix || '');
+      if (progress < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+</script>
+</body>
+</html>
